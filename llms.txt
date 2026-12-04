@@ -1,0 +1,19 @@
+# checkout-autorecharge
+
+> Async Rust checkout flow that configures balance recharge and sends order updates.
+
+## What this repository proves
+
+User outcome: A compact checkout decision with balance recharge and receipt notification paths.
+Use case: ecommerce checkout continuity
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `account.autorecharge.configure`
+
+Infrai capabilities used: account.budget.set, account.autorecharge.configure, account.balance, email.send
+Runnable entry points: `src/main.rs`
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
